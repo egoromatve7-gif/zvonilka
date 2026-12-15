@@ -1,5 +1,4 @@
 
-kotlin
 package com.iosdialer.app
 
 import android.Manifest
@@ -776,4 +775,3 @@ Text("Выдать", color = Color.White)
 }
 }
 }
-
