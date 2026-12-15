@@ -292,11 +292,11 @@ answerIntent = actions[1].actionIntent
 }
 val ctrl = object : CallController {
 override fun answer() {
-try { answerIntent?.send() } catch (: Exception) {}
+try { answerIntent?.send() } catch (_: Exception) {}
 CallState.clear()
 }
 override fun decline() {
-try { declineIntent?.send() } catch (: Exception) {}
+try { declineIntent?.send() } catch (_: Exception) {}
 CallState.clear()
 }
 override fun hangUp() = decline()
