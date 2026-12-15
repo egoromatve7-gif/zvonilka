@@ -270,7 +270,6 @@ class MessengerListenerService : NotificationListenerService() {
         val source = CallSource.fromPkg(sbn.packageName) ?: return
 
         val isCall = notification.category == Notification.CATEGORY_CALL ||
-Use code with caution.
 (notification.flags and Notification.FLAG_ONGOING_EVENT != 0 && (notification.actions?.size ?: 0) >= 2)
 if (!isCall) return
 val extras = notification.extras
